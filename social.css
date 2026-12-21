@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Redes ancladas · dock lateral (escritorio) y mini-dock (móvil)
+   Se carga DESPUÉS de premium.css.
+   ========================================================================== */
+.social-dock {
+  position: fixed; z-index: 170; left: clamp(.7rem, 1.6vw, 1.4rem); top: 50%;
+  transform: translate(-140%, -50%); opacity: 0;
+  display: flex; flex-direction: column; align-items: center; gap: .55rem;
+  padding: .85rem .5rem .7rem;
+  background: rgba(20,17,15,.82); border: 1px solid rgba(217,196,160,.38); border-radius: 999px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 18px 40px -14px rgba(0,0,0,.55);
+  transition: transform .8s cubic-bezier(.22,1,.36,1), opacity .6s;
+}
+.social-dock.is-visible { transform: translate(0, -50%); opacity: 1; }
+
+.social-dock__label {
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-size: .56rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-soft, #D9C4A0);
+  padding: .15rem 0 .35rem; white-space: nowrap;
+}
+.social-dock__thread {
+  width: 1px; height: 22px;
+  background: repeating-linear-gradient(180deg, var(--gold, #B08D57) 0 4px, transparent 4px 8px);
+}
+.social-dock a {
+  position: relative; display: grid; place-items: center;
+  width: 42px; height: 42px; border-radius: 50%;
+  color: var(--linen, #FAF8F5); background: rgba(250,248,245,.07);
+  border: 1px solid rgba(250,248,245,.14);
+  transition: background .35s, color .35s, transform .35s, border-color .35s;
+}
+.social-dock a svg { width: 19px; height: 19px; fill: currentColor; }
+.social-dock a:hover, .social-dock a:focus-visible {
+  background: var(--gold, #B08D57); color: var(--deep, #14110F); border-color: var(--gold, #B08D57);
+  transform: scale(1.1); outline: none;
+}
+.social-dock a.is-wa:hover, .social-dock a.is-wa:focus-visible { background: #25d366; border-color: #25d366; color: #0b2e18; }
+.social-dock a.is-ig:hover, .social-dock a.is-ig:focus-visible {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); border-color: transparent; color: #fff;
+}
+.social-dock a.is-fb:hover, .social-dock a.is-fb:focus-visible { background: #1877f2; border-color: #1877f2; color: #fff; }
+
+/* Etiqueta emergente (solo con ratón) */
+.social-dock a::after {
+  content: attr(data-tip); position: absolute; left: calc(100% + .75rem); top: 50%;
+  transform: translate(-6px, -50%); opacity: 0; pointer-events: none; white-space: nowrap;
+  padding: .45rem .85rem; border-radius: 999px; background: var(--linen, #FAF8F5); color: var(--ink, #1A1918);
+  font-size: .64rem; letter-spacing: .14em; text-transform: uppercase;
+  box-shadow: 0 10px 26px -10px rgba(0,0,0,.45);
+  transition: opacity .3s, transform .3s;
+}
+@media (hover: hover) {
+  .social-dock a:hover::after, .social-dock a:focus-visible::after { opacity: 1; transform: translate(0, -50%); }
+}
+
+/* Latido suave en WhatsApp para llamar la atención */
+.social-dock a.is-wa::before {
+  content: ''; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid #25d366;
+  animation: dock-pulse 2.8s ease-out infinite; pointer-events: none;
+}
+@keyframes dock-pulse { 0% { transform: scale(1); opacity: .7; } 70%, 100% { transform: scale(1.55); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .social-dock, .social-dock a { transition: none; }
+  .social-dock a.is-wa::before { animation: none; display: none; }
+}
+
+/* Escritorio: dock estrecho para no pisar el texto del margen izquierdo */
+@media (min-width: 761px) {
+  .social-dock { left: .4rem; padding: .7rem .3rem .55rem; gap: .45rem; }
+  .social-dock a { width: 34px; height: 34px; }
+  .social-dock a svg { width: 16px; height: 16px; }
+}
+
+/* Botón de plegado: solo móvil */
+.social-dock__toggle { display: none; }
+
+/* Móvil: botón pequeño que despliega las redes hacia arriba, sobre la barra de cita */
+@media (max-width: 760px) {
+  .social-dock {
+    top: auto; bottom: calc(5.4rem + env(safe-area-inset-bottom)); left: .6rem;
+    transform: translate(-140%, 0); flex-direction: column-reverse; gap: .45rem;
+    padding: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+  .social-dock.is-visible { transform: none; }
+  .social-dock__label, .social-dock__thread { display: none; }
+  .social-dock__toggle {
+    display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; cursor: pointer;
+    background: var(--gold, #B08D57); color: var(--deep, #14110F); border: 1px solid rgba(250,248,245,.5);
+    box-shadow: 0 10px 26px -8px rgba(0,0,0,.55);
+  }
+  .social-dock__toggle svg { width: 20px; height: 20px; fill: currentColor; transition: transform .4s; }
+  .social-dock.is-open .social-dock__toggle svg { transform: scale(1.15) rotate(-10deg); }
+  .social-dock a {
+    width: 42px; height: 42px; background: rgba(20,17,15,.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    opacity: 0; transform: translateY(14px) scale(.7); pointer-events: none;
+    transition: opacity .3s, transform .4s cubic-bezier(.22,1,.36,1), background .35s, color .35s;
+  }
+  .social-dock.is-open a { opacity: 1; transform: none; pointer-events: auto; }
+  .social-dock.is-open a:nth-of-type(2) { transition-delay: .04s; }
+  .social-dock.is-open a:nth-of-type(3) { transition-delay: .08s; }
+  .social-dock.is-open a:nth-of-type(4) { transition-delay: .12s; }
+  .social-dock a::after { display: none; }
+}
+@media print { .social-dock { display: none; } }
