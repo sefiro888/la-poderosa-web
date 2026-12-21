@@ -192,8 +192,7 @@
 </section></template>
 <div id="hero-slot"></div>
     <script>
-    (function(){var n=null;try{n=new URLSearchParams(location.search).get('hero')||localStorage.getItem('lpl-hero')}catch(e){}
-    if(!/^[1-6]$/.test(n||''))n='1';
+    (function(){var n='1'; /* Portada fija: solo la 1 (las demás siguen en las plantillas hv-2..hv-6) */
     var t=document.getElementById('hv-'+n);var s=document.getElementById('hero-slot');
     s.parentNode.replaceChild(t.content.cloneNode(true),s);})();
     </script>

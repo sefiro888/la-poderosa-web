@@ -7,19 +7,7 @@
   if (!hero) return;
   const n = hero.dataset.hv;
 
-  /* Selector provisional: elegir portada (se guarda y recarga) */
-  const sw = document.createElement('div');
-  sw.className = 'hv-switch';
-  sw.innerHTML = '<span>Portada</span>' + [1, 2, 3, 4, 5, 6].map((i) => `<button type="button" data-n="${i}" class="${String(i) === n ? 'is-active' : ''}" aria-label="Portada ${i}">${i}</button>`).join('');
-  document.body.appendChild(sw);
-  sw.addEventListener('click', (e) => {
-    const b = e.target.closest('button[data-n]');
-    if (!b) return;
-    try { localStorage.setItem('lpl-hero', b.dataset.n); } catch (err) { /* ignore */ }
-    const u = new URL(location.href);
-    u.searchParams.set('hero', b.dataset.n);
-    location.href = u.toString();
-  });
+  /* Portada fija (la 1): selector provisional desactivado */
 
   /* V4 · slider */
   if (n === '4') {
