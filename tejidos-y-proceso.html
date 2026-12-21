@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tejidos Nobles &amp; Proceso Artesanal · La Poderosa Lab Atelier Menorca</title>
+  <meta name="description" content="Muestrario táctil de lino crudo, lana virgen italiana, algodón orgánico y seda/jacquard, y los 4 pasos de sastrería a medida en Maó, Menorca.">
+  <link rel="icon" type="image/png" href="assets/img/icon-ink.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="premium.css">
+  <link rel="stylesheet" href="heroes.css">
+  <link rel="stylesheet" href="ilustraciones.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="thread-progress" id="thread-progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <nav class="nav" aria-label="Principal">
+        <a href="atelier.html" data-i18n="nav.atelier">El Atelier</a>
+        <a href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a href="lookbook.html" data-i18n="nav.lookbook">Lookbook</a>
+        <a href="tejidos-y-proceso.html" class="is-current" data-i18n="nav.materials">Tejidos</a>
+        <a href="cita.html" data-i18n="nav.appointment">Cita previa</a>
+      </nav>
+      <a href="index.html" class="brand" aria-label="Inicio · La Poderosa Lab Atelier">
+        <img class="logo-white" src="assets/img/logo-white.png" alt="" aria-hidden="true" width="900" height="323">
+        <img class="logo-ink" src="assets/img/logo-ink.png" alt="La Poderosa Lab Atelier Menorca" width="900" height="323">
+      </a>
+      <div class="header-tools">
+        <div class="langs" role="group" aria-label="Idioma">
+          <button type="button" data-lang="es" class="is-active">ES</button><span>/</span>
+          <button type="button" data-lang="ca">CA</button><span>/</span>
+          <button type="button" data-lang="it">IT</button><span>/</span>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a href="cita.html" class="btn btn--sm btn--header" data-i18n="nav.cta">Cita previa</a>
+        <button type="button" class="burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="Menú móvil">
+      <a href="index.html"><span>Inicio</span><small>00</small></a>
+      <a href="atelier.html"><span data-i18n="nav.atelier">El Atelier</span><small>01</small></a>
+      <a href="servicios.html"><span data-i18n="nav.services">Servicios</span><small>02</small></a>
+      <a href="lookbook.html"><span data-i18n="nav.lookbook">Lookbook</span><small>03</small></a>
+      <a href="tejidos-y-proceso.html"><span data-i18n="nav.materials">Tejidos &amp; Proceso</span><small>04</small></a>
+      <a href="cita.html"><span data-i18n="nav.appointment">Cita previa</span><small>05</small></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="fhero">
+      <figure class="fhero-bg"><img src="assets/img/hero-tejidos.jpg" alt="Rollos de lino crudo, lana italiana, algodón y seda con dedal de latón" style="--pos:50% 62%" fetchpriority="high"></figure>
+      <div class="container fhero-in">
+        <div class="breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Tejidos &amp; Proceso</span></div>
+        <p class="eyebrow">Materia prima y método</p>
+        <h1 class="display">El tacto <em>lo decide todo</em></h1>
+        <p class="fhero-short">Cada tejido dicta su patrón y su caída. Fibras honestas para que cada prenda envejezca con nobleza.</p>
+      </div>
+      <div class="tape tape--hero" role="marquee" aria-label="Atelier"><div class="tape-track"><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>Lino</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>Lana virgen</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Algodón</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>Seda</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Patrón propio</span><span class="tape-item"><span class="tape-num">60</span><span class="tape-btn"></span>Acabados a mano</span><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>Lino</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>Lana virgen</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Algodón</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>Seda</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Patrón propio</span><span class="tape-item"><span class="tape-num">60</span><span class="tape-btn"></span>Acabados a mano</span></div></div>
+      <div class="fhero-cap"><span>Cap. 04 · Fibras Nobles</span><span>Muestrario</span></div>
+    </section>
+
+    <section class="fintro">
+      <img class="wm wm--tr" src="assets/ilustraciones/lino-lupa.webp" alt="" aria-hidden="true" loading="lazy" style="--r:-4deg">
+      <div class="container fintro-grid">
+        <p class="fintro-lead reveal">El tejido <em>manda</em>: el patrón se piensa a partir de su caída.</p>
+        <div class="fintro-body reveal d1">
+          <p>Cada tejido dicta su propio patrón y caída. Seleccionamos fibras honestas —lino, lana virgen, algodón y seda— para que cada prenda envejezca con nobleza.</p>
+          <p>Trabajamos lino, lana virgen, algodón y seda. Por eso la elección del tejido es parte de la conversación inicial, antes de trazar nada.</p>
+          <div class="fintro-facts"><div><b>4 fibras</b><span>Lino · lana · algodón · seda</span></div><div><b>Patrón propio</b><span>Para cada prenda</span></div><div><b>A mano</b><span>Acabados</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <img class="wm wm--br" src="assets/ilustraciones/lana.webp" alt="" aria-hidden="true" loading="lazy" style="--r:4deg">
+      <div class="container">
+        <figure class="materials-hero reveal-img">
+          <img src="assets/img/fabric-swatches.jpg" alt="Muestrario completo de tejidos del atelier" loading="lazy">
+          <figcaption>Muestrario táctil en C/ S'Arraval 51, Maó</figcaption>
+        </figure>
+
+        <div class="materials">
+          <div class="material reveal">
+            <div class="swatch"><img src="assets/img/swatch-linen.jpg" alt="Macro de lino crudo mediterráneo" loading="lazy"></div>
+            <h3>Lino</h3>
+            <p class="origin-tag">Mediterráneo · crudo</p>
+            <p>Fibra vegetal transpirable de caída fresca y viva. Con cada lavado gana suavidad sin perder carácter.</p>
+            <div class="material-specs">
+              <div><span>Gramaje</span><b>165–240 g/m²</b></div>
+              <div><span>Temporada</span><b>Primavera / Verano</b></div>
+              <div><span>Ideal para</span><b>Camisas, vestidos, forros</b></div>
+            </div>
+          </div>
+          <div class="material reveal d1">
+            <div class="swatch"><img src="assets/img/swatch-wool.jpg" alt="Macro de lana virgen italiana" loading="lazy"></div>
+            <h3>Lana italiana</h3>
+            <p class="origin-tag">100 % lana virgen</p>
+            <p>Sarga fina termorreguladora que recupera su forma natural tras el uso y responde con precisión al vapor de plancha.</p>
+            <div class="material-specs">
+              <div><span>Gramaje</span><b>260–320 g/m²</b></div>
+              <div><span>Temporada</span><b>Todo el año / Invierno</b></div>
+              <div><span>Ideal para</span><b>Trajes, pantalones, abrigos</b></div>
+            </div>
+          </div>
+          <div class="material reveal d2">
+            <div class="swatch"><img src="assets/img/swatch-cotton.jpg" alt="Macro de algodón orgánico natural" loading="lazy"></div>
+            <h3>Algodón</h3>
+            <p class="origin-tag">Natural · orgánico</p>
+            <p>Popelín y loneta ligera de tacto limpio y amable con la piel, perfecto para estructuras limpias y prendas diarias.</p>
+            <div class="material-specs">
+              <div><span>Gramaje</span><b>130–280 g/m²</b></div>
+              <div><span>Temporada</span><b>4 estaciones</b></div>
+              <div><span>Ideal para</span><b>Kimonos, camisería, urban</b></div>
+            </div>
+          </div>
+          <div class="material reveal d3">
+            <div class="swatch"><img src="assets/img/swatch-silk.jpg" alt="Macro de seda y jacquard artesanal" loading="lazy"></div>
+            <h3>Seda &amp; Jacquard</h3>
+            <p class="origin-tag">Ceremonia · edición cápsula</p>
+            <p>Sedas con brillo contenido, tules y jacquards de autor como el textil Missoni para piezas únicas y bolsos cápsula.</p>
+            <div class="material-specs">
+              <div><span>Gramaje</span><b>90–310 g/m²</b></div>
+              <div><span>Temporada</span><b>Eventos y cápsula</b></div>
+              <div><span>Ideal para</span><b>Ceremonia, bolsos, forros</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cotton" id="proceso">
+      <img class="wm wm--bl" src="assets/ilustraciones/lino-alfileres.webp" alt="" aria-hidden="true" loading="lazy" style="--r:-6deg">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <div>
+            <p class="eyebrow">El método</p>
+            <h2 class="h2">Así nace <em>una pieza única</em></h2>
+          </div>
+          <p class="section-head-aside">Cuatro pasos sin prisa en nuestro atelier de Maó.</p>
+        </div>
+
+        <div class="process">
+          <div class="process-sticky">
+            <div class="process-frame">
+              <img class="is-active" src="assets/img/real-cutting-table.jpg" alt="Mesa real de corte con patrones kraft, regla curva y ruleta de patronaje" loading="lazy">
+              <img src="assets/ig/degucnfsbzz-maquina-coser-patron.jpg" alt="Prueba de patrón con tijeras" loading="lazy">
+              <img src="assets/img/real-toile-vest.jpg" alt="Toile de chaleco sastre en glasilla con pinzas trazadas a mano" loading="lazy">
+              <img src="assets/ig/dgadfaldiof-1-pantalon-sastre-lana.jpg" alt="Pantalón sastre terminado" loading="lazy">
+              <span class="process-counter" id="process-counter">01 / 04</span>
+            </div>
+          </div>
+          <ol class="process-steps">
+            <li class="p-step is-active">
+              <span class="p-step-num">01</span>
+              <h3 class="h3">Primera cita e inspiración</h3>
+              <p>Nos reunimos en el atelier para escuchar tu idea, estudiar la ocasión, probar caídas sobre el cuerpo y dibujar juntas las primeras líneas del diseño.</p>
+              <ul><li>Conversación</li><li>Boceto</li><li>Presupuesto cerrado</li></ul>
+            </li>
+            <li class="p-step">
+              <span class="p-step-num">02</span>
+              <h3 class="h3">Medidas, patrón y tejido</h3>
+              <p>Tomamos tus medidas anatómicas y trazamos un patrón exclusivo en papel o mediante moulage directo sobre el maniquí. Elegimos el tejido tocándolo.</p>
+              <ul><li>Patrón único</li><li>Moulage</li><li>Muestrario</li></ul>
+            </li>
+            <li class="p-step">
+              <span class="p-step-num">03</span>
+              <h3 class="h3">Pruebas y ajuste artesanal</h3>
+              <p>Hilvanamos la prenda y la ajustamos sobre ti en dos o tres pruebas para afinar hombros, sisas, pinzas y largos al milímetro.</p>
+              <ul><li>Hilvanado</li><li>2–3 pruebas</li><li>Ajuste fino</li></ul>
+            </li>
+            <li class="p-step">
+              <span class="p-step-num">04</span>
+              <h3 class="h3">Entrega de tu pieza</h3>
+              <p>Remates cosidos a mano, planchado tradicional de sastrería y entrega de una creación irrepetible pensada para durar décadas.</p>
+              <ul><li>Acabados manuales</li><li>Planchado sastre</li><li>Etiqueta de autora</li></ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2 class="h2">¿Vienes a <em>tocar los tejidos</em>?</h2>
+        <a href="cita.html" class="btn btn--gold"><span>Reservar cita</span> <span class="arrow">→</span></a>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>La Poderosa Lab Atelier</h4>
+          <p>Sastrería a medida, prendas de autora y arreglos de alta precisión. Hecho a mano por Carmela Rosciano en Maó, Menorca.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="atelier.html">El Atelier</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="lookbook.html">Lookbook</a></li>
+            <li><a href="tejidos-y-proceso.html">Tejidos y proceso</a></li>
+            <li><a href="cita.html">Cita previa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visítanos</h4>
+          <ul>
+            <li>C/ S'Arraval, 51</li>
+            <li>07701 Maó, Menorca</li>
+            <li><a href="tel:+34680674225">+34 680 674 225</a></li>
+            <li><a href="mailto:roscianocarmela@gmail.com">roscianocarmela@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Síguenos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/la_poderosa_lab/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/LaPoderosa.dressmaker/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.etsy.com/people/carmelarosciano1" target="_blank" rel="noopener">Etsy</a></li>
+            <li><a href="https://linktr.ee/lapoderosalab" target="_blank" rel="noopener">Linktree</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-big" aria-hidden="true">La Poderosa</div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> La Poderosa Lab Atelier · Carmela Rosciano</span>
+        <span>Hecho a mano en Menorca</span>
+      </div>
+    </div>
+  </footer>
+  <div class="cta-bar" aria-label="Acciones rápidas">
+    <a href="cita.html">Cita previa</a>
+    <a class="wa" href="https://wa.me/34680674225" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+  <script src="premium.js"></script>
+</body>
+</html>

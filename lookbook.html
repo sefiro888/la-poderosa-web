@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lookbook &amp; Vídeos · La Poderosa Lab Atelier Menorca</title>
+  <meta name="description" content="Archivo visual y vídeos de La Poderosa Lab Atelier: trajes a medida en lana italiana, Línea Okinawa, Capsule Bags, Poncho Can Lladó y detalles del taller en Maó.">
+  <link rel="icon" type="image/png" href="assets/img/icon-ink.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="premium.css">
+  <link rel="stylesheet" href="heroes.css">
+  <link rel="stylesheet" href="ilustraciones.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="thread-progress" id="thread-progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <nav class="nav" aria-label="Principal">
+        <a href="atelier.html" data-i18n="nav.atelier">El Atelier</a>
+        <a href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a href="lookbook.html" class="is-current" data-i18n="nav.lookbook">Lookbook</a>
+        <a href="tejidos-y-proceso.html" data-i18n="nav.materials">Tejidos</a>
+        <a href="cita.html" data-i18n="nav.appointment">Cita previa</a>
+      </nav>
+      <a href="index.html" class="brand" aria-label="Inicio · La Poderosa Lab Atelier">
+        <img class="logo-white" src="assets/img/logo-white.png" alt="" aria-hidden="true" width="900" height="323">
+        <img class="logo-ink" src="assets/img/logo-ink.png" alt="La Poderosa Lab Atelier Menorca" width="900" height="323">
+      </a>
+      <div class="header-tools">
+        <div class="langs" role="group" aria-label="Idioma">
+          <button type="button" data-lang="es" class="is-active">ES</button><span>/</span>
+          <button type="button" data-lang="ca">CA</button><span>/</span>
+          <button type="button" data-lang="it">IT</button><span>/</span>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a href="cita.html" class="btn btn--sm btn--header" data-i18n="nav.cta">Cita previa</a>
+        <button type="button" class="burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="Menú móvil">
+      <a href="index.html"><span>Inicio</span><small>00</small></a>
+      <a href="atelier.html"><span data-i18n="nav.atelier">El Atelier</span><small>01</small></a>
+      <a href="servicios.html"><span data-i18n="nav.services">Servicios</span><small>02</small></a>
+      <a href="lookbook.html"><span data-i18n="nav.lookbook">Lookbook</span><small>03</small></a>
+      <a href="tejidos-y-proceso.html"><span data-i18n="nav.materials">Tejidos &amp; Proceso</span><small>04</small></a>
+      <a href="cita.html"><span data-i18n="nav.appointment">Cita previa</span><small>05</small></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="fhero">
+      <figure class="fhero-bg"><img src="assets/img/hero-lookbook.jpg" alt="Perchero con prendas artesanales en lino crudo, seda y lana en el atelier" style="--pos:50% 38%" fetchpriority="high"></figure>
+      <div class="container fhero-in">
+        <div class="breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Lookbook</span></div>
+        <p class="eyebrow">Archivo visual · Maó, Menorca</p>
+        <h1 class="display">Creaciones <em>del atelier</em></h1>
+        <p class="fhero-short">Prendas y accesorios nacidos de un patrón trazado a mano. Pulsa cualquier pieza para ver su ficha.</p>
+      </div>
+      <div class="tape tape--hero" role="marquee" aria-label="Atelier"><div class="tape-track"><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>Archivo del atelier</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>Piezas únicas</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Hecho en Maó</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>Pieza a pieza</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Patrón trazado a mano</span><span class="tape-item"><span class="tape-num">60</span><span class="tape-btn"></span>Edición limitada</span><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>Archivo del atelier</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>Piezas únicas</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Hecho en Maó</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>Pieza a pieza</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Patrón trazado a mano</span><span class="tape-item"><span class="tape-num">60</span><span class="tape-btn"></span>Edición limitada</span></div></div>
+      <div class="fhero-cap"><span>Cap. 03 · Archivo Visual</span><span>Edición Limitada</span></div>
+    </section>
+
+    <section class="fintro">
+      <img class="wm wm--tr" src="assets/ilustraciones/maniqui-encaje.webp" alt="" aria-hidden="true" loading="lazy" style="--r:3deg">
+      <div class="container fintro-grid">
+        <p class="fintro-lead reveal">Un archivo vivo de <em>piezas únicas</em>, hechas en Maó.</p>
+        <div class="fintro-body reveal d1">
+          <p>Cada prenda y accesorio nace de un patrón trazado a mano en C/ S'Arraval 51. Explora por categoría o pulsa cualquier pieza para ver su ficha detallada.</p>
+          <p>Encontrarás sastrería, prendas de autora, transformaciones y accesorios. Si algo te inspira, cuéntanoslo en la cita y lo hablamos.</p>
+          <div class="fintro-facts"><div><b>A mano</b><span>Hecho en Maó</span></div><div><b>Pieza a pieza</b><span>Sin producción en serie</span></div><div><b>Limitada</b><span>Edición del atelier</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lookbook">
+      <img class="wm wm--br" src="assets/ilustraciones/lino-alfileres.webp" alt="" aria-hidden="true" loading="lazy" style="--r:-4deg">
+      <div class="container">
+        <div class="lookbook-bar">
+          <div>
+            <p class="eyebrow">Colección y encargos</p>
+            <h2 class="h2">Piezas <em>seleccionadas</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar">
+            <button type="button" class="filter is-active" data-filter="all">Todo</button>
+            <button type="button" class="filter" data-filter="bespoke">A medida</button>
+            <button type="button" class="filter" data-filter="author">Prendas de autora</button>
+            <button type="button" class="filter" data-filter="transform">Transformaciones</button>
+            <button type="button" class="filter" data-filter="atelier">El taller</button>
+          </div>
+        </div>
+
+        <div class="masonry">
+          <article class="look reveal" tabindex="0" data-cat="bespoke" data-id="l1" data-cursor="ui.view" data-desc="Pantalón de traje confeccionado a medida en 100 % lana italiana, con pinzas delanteras y caída limpia.">
+            <figure><img src="assets/ig/dgadfaldiof-1-pantalon-sastre-lana.jpg" alt="Pantalón sastre a medida en lana italiana" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Pantalón sastre · lana italiana</h3><span class="tag">A medida</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="author" data-id="l2" data-cursor="ui.view" data-desc="Bolsa de viaje de la colección cápsula en textil Missoni, forro de lino y asas de cuerda de algodón.">
+            <figure><img src="assets/ig/dfy59zkdl5v-1-bolsa-viaje-missoni.jpg" alt="Bolsa de viaje cápsula en textil Missoni" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Travel bag · Capsule</h3><span class="tag">De autora</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="bespoke" data-id="l3" data-cursor="ui.view" data-desc="Chaqueta urban bespoke para hombre: patrón propio, construcción ligera y entalle a medida.">
+            <figure><img src="assets/ig/dd3rvzadpg4-2-urban-bespoke-jacket.jpg" alt="Chaqueta urban bespoke a medida" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Chaqueta urban bespoke</h3><span class="tag">A medida</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="transform author" data-id="l4" data-cursor="ui.view" data-desc="Poncho Can Lladó: homenaje a Na Paqui y a la historia del edificio que hoy acoge el atelier.">
+            <figure><img src="assets/ig/dcotmfadog6-2-poncho-can-llado.jpg" alt="Poncho Can Lladó de perfil" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Poncho Can Lladó</h3><span class="tag">De autora</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="author" data-id="l5" data-cursor="ui.view" data-desc="Kimono corto con bolsillos en lana y algodón, Línea Okinawa. Pieza única de la colección de invierno.">
+            <figure><img src="assets/ig/dgm7shpssfd-kimono-okinawa.jpg" alt="Kimono corto Línea Okinawa" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Kimono · Línea Okinawa</h3><span class="tag">De autora</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="bespoke" data-id="l6" data-cursor="ui.view" data-desc="Falda de flamenca a medida con lunares, en colaboración con la bailaora Elena Barajas.">
+            <figure><img src="assets/ig/dfug0gomhr4-falda.jpg" alt="Falda flamenca de lunares a medida" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Falda flamenca a medida</h3><span class="tag">A medida</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="author" data-id="l8" data-cursor="ui.view" data-desc="Sudadera personalizada urban bespoke, con botonadura y bolsillos de vivo, cosida en el atelier.">
+            <figure><img src="assets/ig/dctd6hpsysm-felpa-personalizzata.jpg" alt="Sudadera personalizada urban bespoke" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Sudadera personalizada</h3><span class="tag">De autora</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="atelier" data-id="l9" data-cursor="ui.view" data-desc="El escaparate de C/ S'Arraval 51 vestido para Navidad, con piezas de autora y la bolsa cápsula.">
+            <figure><img src="assets/ig/dgpivkvgmev-2-atelier-escaparate-sombreros.jpg" alt="Escaparate navideño del atelier" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>El escaparate de S'Arraval</h3><span class="tag">El taller</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="atelier" data-id="l11" data-cursor="ui.view" data-desc="Prueba de patrón: el tejido cortado sobre la mesa antes del primer hilvanado.">
+            <figure><img src="assets/ig/degucnfsbzz-maquina-coser-patron.jpg" alt="Prueba de patrón con tijeras" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Prueba de patrón</h3><span class="tag">El taller</span></figcaption>
+          </article>
+          <article class="look reveal" tabindex="0" data-cat="transform atelier" data-id="l16" data-cursor="ui.view" data-desc="Textiles a medida para el hogar: cojines de lino crudo con el sello de La Poderosa Lab.">
+            <figure><img src="assets/img/linen-cushion.jpg" alt="Cojín de lino crudo con sello del atelier" loading="lazy"><span class="zoom"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M8 3v10M3 8h10"/></svg></span></figure>
+            <figcaption><h3>Lino crudo para el hogar</h3><span class="tag">Transformación</span></figcaption>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9B · INTERACTIVE 3D CLOTHING RAIL ===================== -->
+    <section class="section" id="perchero">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">05b</span>
+          <div>
+            <p class="eyebrow">Perchero Interactivo</p>
+            <h2 class="h2 reveal">Toca, desliza y gira <em>cada prenda</em></h2>
+          </div>
+          <p class="section-head-aside reveal">Pasa el ratón para girar las piezas en 3D, arrastra las perchas por la barra o pulsa una prenda para verla frente y espalda.</p>
+        </div>
+      </div>
+      <div class="rail-wrap" id="atelier-rail"></div>
+    </section>
+
+    <section class="section section--sand" id="videos">
+      <img class="wm wm--bl" src="assets/ilustraciones/maquina.webp" alt="" aria-hidden="true" loading="lazy" style="--r:3deg">
+      <div class="container">
+        <div class="reels-head">
+          <div>
+            <p class="eyebrow">El atelier en movimiento</p>
+            <h2 class="h2">Vídeos y <em>reels del taller</em></h2>
+          </div>
+          <p class="section-head-aside">Pulsa un vídeo para escucharlo. Los demás abren directamente en Instagram.</p>
+        </div>
+        <div class="reels">
+          <article class="reel" data-cursor="ui.play">
+            <video muted loop playsinline preload="none" poster="assets/ig/de14lcps8h-poster.jpg" data-src="assets/ig/de14lcps8h-bespoke-bata-zapatos.mp4"></video>
+            <span class="reel-play" aria-hidden="true"><svg class="i-play" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>
+            <div class="reel-meta"><span>#bespoke</span><h3>Una pieza a medida, de cerca</h3></div>
+          </article>
+          <article class="reel" data-cursor="ui.play">
+            <video muted loop playsinline preload="none" poster="assets/ig/df6rudutwgy-poster.jpg" data-src="assets/ig/df6rudutwgy-camara-menorca-carmela.mp4"></video>
+            <span class="reel-play" aria-hidden="true"><svg class="i-play" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>
+            <div class="reel-meta"><span>Cámara de Comercio</span><h3>Carmela, mujer emprendedora</h3></div>
+          </article>
+          <article class="reel" data-cursor="ui.play">
+            <video muted loop playsinline preload="none" poster="assets/ig/c64ns44tnou-poster.jpg" data-src="assets/ig/c64ns44tnou-desfile-solidario.mp4"></video>
+            <span class="reel-play" aria-hidden="true"><svg class="i-play" viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 12 12"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/></svg></span>
+            <div class="reel-meta"><span>Alaior · 2024</span><h3>Desfile solidario</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2 class="h2">¿Quieres una <em>pieza similar</em>?</h2>
+        <a href="cita.html" class="btn btn--gold"><span>Consultar disponibilidad</span> <span class="arrow">→</span></a>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>La Poderosa Lab Atelier</h4>
+          <p>Sastrería a medida, prendas de autora y arreglos de alta precisión. Hecho a mano por Carmela Rosciano en Maó, Menorca.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="atelier.html">El Atelier</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="lookbook.html">Lookbook</a></li>
+            <li><a href="tejidos-y-proceso.html">Tejidos y proceso</a></li>
+            <li><a href="cita.html">Cita previa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visítanos</h4>
+          <ul>
+            <li>C/ S'Arraval, 51</li>
+            <li>07701 Maó, Menorca</li>
+            <li><a href="tel:+34680674225">+34 680 674 225</a></li>
+            <li><a href="mailto:roscianocarmela@gmail.com">roscianocarmela@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Síguenos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/la_poderosa_lab/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/LaPoderosa.dressmaker/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.etsy.com/people/carmelarosciano1" target="_blank" rel="noopener">Etsy</a></li>
+            <li><a href="https://linktr.ee/lapoderosalab" target="_blank" rel="noopener">Linktree</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-big" aria-hidden="true">La Poderosa</div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> La Poderosa Lab Atelier · Carmela Rosciano</span>
+        <span>Hecho a mano en Menorca</span>
+      </div>
+    </div>
+  </footer>
+  <div class="cta-bar" aria-label="Acciones rápidas">
+    <a href="cita.html">Cita previa</a>
+    <a class="wa" href="https://wa.me/34680674225" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lb-title">
+    <button type="button" class="lb-close" id="lb-close"><span>Cerrar</span> <span aria-hidden="true">×</span></button>
+    <button type="button" class="circle-btn lb-prev" id="lb-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="circle-btn lb-next" id="lb-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="lb-inner">
+      <div class="lb-media" id="lb-media"></div>
+      <div class="lb-caption"><span class="tag" id="lb-tag"></span><h3 id="lb-title"></h3><p id="lb-desc"></p><p class="lb-count" id="lb-count"></p></div>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+  <script src="premium.js"></script>
+  <script src="rail.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cita Previa, Horarios &amp; Contacto en Maó · La Poderosa Lab Atelier</title>
+  <meta name="description" content="Solicita cita previa en La Poderosa Lab Atelier (C/ S'Arraval 51, Maó, Menorca). WhatsApp +34 680 674 225, horarios, mapa y preguntas frecuentes.">
+  <link rel="icon" type="image/png" href="assets/img/icon-ink.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="premium.css">
+  <link rel="stylesheet" href="heroes.css">
+  <link rel="stylesheet" href="ilustraciones.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="thread-progress" id="thread-progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <nav class="nav" aria-label="Principal">
+        <a href="atelier.html" data-i18n="nav.atelier">El Atelier</a>
+        <a href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a href="lookbook.html" data-i18n="nav.lookbook">Lookbook</a>
+        <a href="tejidos-y-proceso.html" data-i18n="nav.materials">Tejidos</a>
+        <a href="cita.html" class="is-current" data-i18n="nav.appointment">Cita previa</a>
+      </nav>
+      <a href="index.html" class="brand" aria-label="Inicio · La Poderosa Lab Atelier">
+        <img class="logo-white" src="assets/img/logo-white.png" alt="" aria-hidden="true" width="900" height="323">
+        <img class="logo-ink" src="assets/img/logo-ink.png" alt="La Poderosa Lab Atelier Menorca" width="900" height="323">
+      </a>
+      <div class="header-tools">
+        <div class="langs" role="group" aria-label="Idioma">
+          <button type="button" data-lang="es" class="is-active">ES</button><span>/</span>
+          <button type="button" data-lang="ca">CA</button><span>/</span>
+          <button type="button" data-lang="it">IT</button><span>/</span>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a href="#appointment-form" class="btn btn--sm btn--header" data-i18n="nav.cta">Cita previa</a>
+        <button type="button" class="burger" id="burger" aria-label="Menú" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="Menú móvil">
+      <a href="index.html"><span>Inicio</span><small>00</small></a>
+      <a href="atelier.html"><span data-i18n="nav.atelier">El Atelier</span><small>01</small></a>
+      <a href="servicios.html"><span data-i18n="nav.services">Servicios</span><small>02</small></a>
+      <a href="lookbook.html"><span data-i18n="nav.lookbook">Lookbook</span><small>03</small></a>
+      <a href="tejidos-y-proceso.html"><span data-i18n="nav.materials">Tejidos &amp; Proceso</span><small>04</small></a>
+      <a href="cita.html"><span data-i18n="nav.appointment">Cita previa</span><small>05</small></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="fhero">
+      <figure class="fhero-bg"><img src="assets/img/hero-cita.jpg" alt="Rincón de pruebas con espejo, cortinas de lino y cuaderno de bocetos en Maó" style="--pos:50% 58%" fetchpriority="high"></figure>
+      <div class="container fhero-in">
+        <div class="breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Cita Previa</span></div>
+        <p class="eyebrow">C/ S'Arraval, 51 · Maó, Menorca</p>
+        <h1 class="display">Reserva tu visita <em>al atelier</em></h1>
+        <p class="fhero-short">Atendemos con cita previa para dedicarte el tiempo y la calma que cada encargo merece.</p>
+      </div>
+      <div class="tape tape--hero" role="marquee" aria-label="Atelier"><div class="tape-track"><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>WhatsApp +34 680 674 225</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>C/ S'Arraval 51 · Maó</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Con cita previa</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>También fuera de horario</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Te esperamos</span><span class="tape-item"><span class="tape-num">10</span><span class="tape-btn"></span>WhatsApp +34 680 674 225</span><span class="tape-item"><span class="tape-num">20</span><span class="tape-btn"></span>C/ S'Arraval 51 · Maó</span><span class="tape-item"><span class="tape-num">30</span><span class="tape-btn"></span>Con cita previa</span><span class="tape-item"><span class="tape-num">40</span><span class="tape-btn"></span>También fuera de horario</span><span class="tape-item"><span class="tape-num">50</span><span class="tape-btn"></span>Te esperamos</span></div></div>
+      <div class="fhero-cap"><span>Cap. 05 · Sala de Pruebas</span><span>Cita Previa</span></div>
+    </section>
+
+    <section class="fintro">
+      <img class="wm wm--tr" src="assets/ilustraciones/brujula.webp" alt="" aria-hidden="true" loading="lazy" style="--r:5deg">
+      <div class="container fintro-grid">
+        <p class="fintro-lead reveal">Un minuto para pedir cita y <em>todo el tiempo</em> para tu prenda.</p>
+        <div class="fintro-body reveal d1">
+          <p>Atendemos con cita previa para dedicarte el tiempo y la calma que cada encargo merece. Escríbenos por WhatsApp o rellena el formulario.</p>
+          <p>Para arreglos sencillos puedes pasar en horario de tienda. Los encargos a medida requieren cita, y también atendemos con cita fuera del horario comercial. Más abajo tienes el horario completo.</p>
+          <div class="fintro-facts"><div><b>WhatsApp</b><span>+34 680 674 225</span></div><div><b>Atelier</b><span>C/ S'Arraval 51 · Maó</span></div><div><b>Con cita</b><span>También fuera de horario</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <img class="wm wm--br" src="assets/ilustraciones/ventana.webp" alt="" aria-hidden="true" loading="lazy" style="--r:2deg">
+      <div class="container">
+        <div class="visit reveal">
+          <div class="visit-map">
+            <iframe title="Mapa: La Poderosa Lab Atelier, C/ S'Arraval 51, Maó" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Carrer%20de%20s'Arraval%2051%2C%2007701%20Ma%C3%B3%2C%20Menorca&z=17&output=embed"></iframe>
+          </div>
+          <div class="visit-info">
+            <div class="visit-row">
+              <span class="visit-label">Dirección</span>
+              <div class="visit-value">
+                <span class="big">C/ S'Arraval, 51</span>
+                <span class="muted">Antiguo Can Lladó · 07701 Maó, Menorca</span>
+                <a class="thread-link" href="https://share.google/OvuSWqUytNj7YEfb6" target="_blank" rel="noopener">Cómo llegar</a>
+              </div>
+            </div>
+            <div class="visit-row">
+              <span class="visit-label">Horario</span>
+              <div class="visit-value">
+                <span class="open-now" id="open-now"
+                  data-hours='{"mon":[["10:00","13:00"]],"tue":[["10:00","13:00"]],"wed":[["10:00","13:00"]],"thu":[["10:00","13:00"]],"fri":[["10:00","13:00"],["18:00","20:00"]],"sat":[["11:00","13:00"]]}'
+                  data-special='{"until":"2026-12-20","mon":[["10:00","13:30"],["17:00","20:00"]],"tue":[["10:00","13:30"]],"wed":[["10:00","13:30"]],"thu":[["10:00","13:30"]],"fri":[["10:00","13:30"],["17:00","20:00"]],"sat":[["10:00","13:30"]]}'><i></i><span>—</span></span>
+                <div class="hours">
+                  <div><span>Lunes a jueves</span><span>10:00 – 13:00</span></div>
+                  <div><span>Viernes</span><span>10:00 – 13:00 · 18:00 – 20:00</span></div>
+                  <div><span>Sábado</span><span>11:00 – 13:00</span></div>
+                  <div><span>Domingo</span><span>Cerrado</span></div>
+                </div>
+                <p class="muted" style="font-size:.82rem">Navidad (hasta 20 dic): L y V 10:00–13:30 y 17:00–20:00; M–S 10:00–13:30. Cita previa fuera de horario.</p>
+              </div>
+            </div>
+            <div class="visit-row">
+              <span class="visit-label">Contacto</span>
+              <div class="visit-value">
+                <a class="big" href="tel:+34680674225">+34 680 674 225</a>
+                <a href="mailto:roscianocarmela@gmail.com">roscianocarmela@gmail.com</a>
+              </div>
+            </div>
+            <div class="visit-row">
+              <span class="visit-label">Redes</span>
+              <div class="socials">
+                <a class="thread-link" href="https://www.instagram.com/la_poderosa_lab/" target="_blank" rel="noopener">Instagram</a>
+                <a class="thread-link" href="https://www.facebook.com/LaPoderosa.dressmaker/" target="_blank" rel="noopener">Facebook</a>
+                <a class="thread-link" href="https://www.etsy.com/people/carmelarosciano1" target="_blank" rel="noopener">Etsy</a>
+                <a class="thread-link" href="https://linktr.ee/lapoderosalab" target="_blank" rel="noopener">Linktree</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact">
+          <div class="contact-aside">
+            <p class="eyebrow">Formulario directo</p>
+            <h2 class="h2">Cuéntanos <em>qué imaginas</em></h2>
+            <p class="muted">Al enviar, se abrirá WhatsApp con tu solicitud lista para Carmela.</p>
+            <img src="assets/ig/dfwf6urv294-poster.jpg" alt="Carmela Rosciano en la puerta del atelier" loading="lazy" style="aspect-ratio:4/5">
+          </div>
+
+          <form class="form reveal" id="appointment-form" novalidate>
+            <div class="field"><label for="f-name">Nombre</label><input id="f-name" name="name" type="text" required placeholder="Tu nombre"></div>
+            <div class="field"><label for="f-contact">Teléfono o email</label><input id="f-contact" name="contact" type="text" required placeholder="+34 …"></div>
+            <fieldset class="field field--full chips">
+              <legend>¿Qué necesitas?</legend>
+              <label class="chip"><input type="radio" name="service" value="Sastrería a medida" checked><span>Sastrería a medida</span></label>
+              <label class="chip"><input type="radio" name="service" value="Prenda de autora"><span>Prenda de autora</span></label>
+              <label class="chip"><input type="radio" name="service" value="Arreglo o transformación"><span>Arreglo o transformación</span></label>
+            </fieldset>
+            <div class="field">
+              <label for="f-garment">Tipo de prenda</label>
+              <select id="f-garment" name="garment">
+                <option value="">Elige una opción</option>
+                <option value="Vestido / ceremonia">Vestido / ceremonia</option>
+                <option value="Traje / pantalón / chaqueta">Traje, pantalón o chaqueta</option>
+                <option value="Prenda vintage o heredada">Prenda vintage o heredada</option>
+                <option value="Pieza de autora / bolsa">Pieza de autora o bolsa</option>
+                <option value="Textil hogar">Textil para el hogar</option>
+              </select>
+            </div>
+            <div class="field"><label for="f-date">Fecha del evento (opcional)</label><input id="f-date" name="date" type="date"></div>
+            <div class="field field--full"><label for="f-msg">Tu idea</label><textarea id="f-msg" name="message" rows="4" required placeholder="Ocasión, tejido, referencias, disponibilidad…"></textarea></div>
+            <div class="field--full"><button type="submit" class="btn btn--ink btn--full"><span>Enviar solicitud por WhatsApp</span> <span class="arrow">→</span></button></div>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2 class="h2">¿Nos vemos <em>en el atelier</em>?</h2>
+        <a href="https://wa.me/34680674225" target="_blank" rel="noopener" class="btn btn--gold"><span>Escribir por WhatsApp</span> <span class="arrow">→</span></a>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>La Poderosa Lab Atelier</h4>
+          <p>Sastrería a medida, prendas de autora y arreglos de alta precisión. Hecho a mano por Carmela Rosciano en Maó, Menorca.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="atelier.html">El Atelier</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="lookbook.html">Lookbook</a></li>
+            <li><a href="tejidos-y-proceso.html">Tejidos y proceso</a></li>
+            <li><a href="cita.html">Cita previa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visítanos</h4>
+          <ul>
+            <li>C/ S'Arraval, 51</li>
+            <li>07701 Maó, Menorca</li>
+            <li><a href="tel:+34680674225">+34 680 674 225</a></li>
+            <li><a href="mailto:roscianocarmela@gmail.com">roscianocarmela@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Síguenos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/la_poderosa_lab/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/LaPoderosa.dressmaker/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.etsy.com/people/carmelarosciano1" target="_blank" rel="noopener">Etsy</a></li>
+            <li><a href="https://linktr.ee/lapoderosalab" target="_blank" rel="noopener">Linktree</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-big" aria-hidden="true">La Poderosa</div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> La Poderosa Lab Atelier · Carmela Rosciano</span>
+        <span>Hecho a mano en Menorca</span>
+      </div>
+    </div>
+  </footer>
+  <div class="cta-bar" aria-label="Acciones rápidas">
+    <a href="cita.html">Cita previa</a>
+    <a class="wa" href="https://wa.me/34680674225" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+  <script src="premium.js"></script>
+</body>
+</html>

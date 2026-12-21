@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>20 Grabados y Marcas de Agua · La Poderosa Lab Atelier Menorca</title>
+  <link rel="icon" type="image/png" href="assets/img/icon-ink.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header site-header--subpage is-solid" id="header">
+    <div class="header-inner">
+      <nav class="nav" aria-label="Principal">
+        <a href="atelier.html">El Atelier</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="tejidos-y-proceso.html">Tejidos</a>
+        <a href="cita.html">Cita previa</a>
+      </nav>
+      <a href="index.html" class="brand" aria-label="Inicio · La Poderosa Lab Atelier">
+        <img class="logo-ink" src="assets/img/logo-ink.png" alt="La Poderosa Lab Atelier Menorca" width="900" height="323">
+      </a>
+      <div class="header-tools">
+        <a href="index.html" class="btn btn--sm btn--header">Volver a portada</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--cotton">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>20 Marcas de Agua</span></div>
+        <p class="eyebrow">Colección Completa · Grabados de Alta Costura</p>
+        <h1 class="display">Las 20 marcas de agua <em>del universo Carmela</em></h1>
+        <p class="lead">Cada una de las 20 láminas está procesada en tinta transparente y versión crema sin bordes rectangulares: grabados calcográficos de sastrería y contornos reales del atelier de Maó.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="wm-gallery" id="wm-gallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const WMS = [
+      { n:'01', file:'wm-01', tag:'Patronaje', title:'Lámina Completa de Patronaje', desc:'Delantero sastre con solapa, pinzas, ojales, curva francesa y manga de dos piezas.', theme:'' },
+      { n:'02', file:'wm-02', tag:'Origen · 2010', title:'Máquina Millepunti «La Poderosa»', desc:'Grabado extraído de la máquina portátil real que dio nombre al atelier.', theme:'wm-card--ink' },
+      { n:'03', file:'wm-03', tag:'Corte', title:'Tijeras de Latón & Lino Crudo', desc:'Contorno calcográfico de la mesa de corte artesanal con cinta métrica.', theme:'wm-card--cotton' },
+      { n:'04', file:'wm-04', tag:'Moulage', title:'Maniquí Sastre & Chaqueta Hilvanada', desc:'Busto clásico con puntadas de hilván blanco y cinta métrica al cuello.', theme:'' },
+      { n:'05', file:'wm-05', tag:'Sastrería', title:'Delantero de Americana & Solapa', desc:'Detalle técnico de línea de quiebre, pinza de entalle y recto hilo.', theme:'wm-card--cotton' },
+      { n:'06', file:'wm-06', tag:'Manga Sastre', title:'Curva Francesa & Manga Dos Piezas', desc:'Geometría de copa anatómica, embebido y regla graduada de patronista.', theme:'wm-card--ink' },
+      { n:'07', file:'wm-07', tag:'Medidas', title:'Cuello Anatómico & Cinta Métrica', desc:'Detalle superior del maniquí para la toma de medidas de hombros y cuello.', theme:'' },
+      { n:'08', file:'wm-08', tag:'Alta Costura', title:'Manos Hilvanando Solapa', desc:'Grabado artesanal de la costura manual previa a las pruebas en taller.', theme:'wm-card--cotton' },
+      { n:'09', file:'wm-09', tag:'Precisión', title:'Aguja de Sastre & Rosa de los Vientos', desc:'Detalle central del emblema con el ojo de la aguja y el rumbo de Menorca.', theme:'' },
+      { n:'10', file:'wm-10', tag:'Muestrario', title:'Dedal de Latón & Telas Nobles', desc:'Bodegón calcográfico de las herramientas y tejidos sobre piedra caliza.', theme:'wm-card--ink' },
+      { n:'11', file:'wm-11', tag:'Fibras', title:'Urdimbre de Lino Mediterráneo', desc:'Trama orgánica del lino crudo sin blanquear extraída en macro real.', theme:'' },
+      { n:'12', file:'wm-12', tag:'Lana', title:'Sarga Diagonal Lana Italiana', desc:'Textura twill de lana virgen 100 % para pantalones y trajes a medida.', theme:'wm-card--cotton' },
+      { n:'13', file:'wm-13', tag:'Directora', title:'Carmela & El Corpiño Escultórico', desc:'Grabado de Carmela Rosciano trabajando el moulage sobre maniquí.', theme:'' },
+      { n:'14', file:'wm-14', tag:'Barcelona · 2015', title:'Archivo El Born · Capa Artesanal', desc:'Silueta de la etapa en Santa Caterina con capa amarilla sobre piedra.', theme:'wm-card--cotton' },
+      { n:'15', file:'wm-15', tag:'Menorca', title:'Emblema Botánico de Maó', desc:'Corona de olivo e hinojo menorquín con aguja de sastre y brújula.', theme:'wm-card--ink' },
+      { n:'16', file:'wm-16', tag:'Atelier', title:'Escaparate C/ S’Arraval, 51', desc:'Grabado del ventanal histórico del antiguo Can Lladó en Mahón.', theme:'' },
+      { n:'17', file:'wm-17', tag:'Autora', title:'Kimono Corto · Línea Okinawa', desc:'Contorno de la pieza única en lana y algodón sobre maniquí.', theme:'wm-card--cotton' },
+      { n:'18', file:'wm-18', tag:'Cápsula', title:'Travel Bag · Tejido Missoni', desc:'Trama chevron y asas de cuerda de algodón de la colección cápsula.', theme:'' },
+      { n:'19', file:'wm-19', tag:'Prototipo', title:'Toile de Chaleco Sastre', desc:'Trazado real de pinzas y bolsillos de vivo sobre glasilla cruda.', theme:'wm-card--cotton' },
+      { n:'20', file:'wm-20', tag:'Ingeniería', title:'Mesa Real de Patronaje · Maó', desc:'Patrones kraft, ruleta roja, regla curva y tijeras en C/ S’Arraval 51.', theme:'wm-card--ink' }
+    ];
+
+    document.getElementById('wm-gallery').innerHTML = WMS.map(w => {
+      const suffix = w.theme === 'wm-card--ink' ? 'cream' : 'ink';
+      return `
+        <article class="wm-card ${w.theme}">
+          <div class="wm-card-head"><span class="wm-card-num">${w.n}</span><span class="wm-card-tag">${w.tag}</span></div>
+          <img class="wm-card-svg" src="assets/img/${w.file}-${suffix}.png" alt="${w.title}" style="opacity:.48;width:225px;max-height:240px;object-fit:contain;">
+          <div class="wm-card-body"><h3>${w.title}</h3><p>${w.desc}</p></div>
+        </article>
+      `;
+    }).join('');
+  </script>
+</body>
+</html>

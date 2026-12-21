@@ -1,0 +1,10 @@
+/* Ilustraciones de fondo (marcas de agua) — recortadas, en tonos lino/latón */
+.section, .fintro { position: relative; overflow-x: clip; }
+.section > .container, .fintro > .container { position: relative; z-index: 2; }
+.wm { position: absolute; z-index: 0; pointer-events: none; user-select: none; width: clamp(240px, 32vw, 500px); height: auto; opacity: .16; mix-blend-mode: multiply; transform: rotate(var(--r, 0deg)); }
+.wm--tr { top: 4%; right: -5%; }
+.wm--tl { top: 4%; left: -5%; }
+.wm--br { bottom: 3%; right: -5%; }
+.wm--bl { bottom: 3%; left: -5%; }
+.section--ink .wm, .origin .wm { display: none; }
+@media (max-width: 900px) { .wm { width: 62vw; opacity: .11; } }

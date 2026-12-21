@@ -1,0 +1,241 @@
+/* ==========================================================================
+   La Poderosa Lab Atelier · Capa "Premium" v3
+   Se carga DESPUÉS de styles.css. Motivo guía: el arco mediterráneo + el hilo.
+   ========================================================================== */
+
+:root {
+  --gold: #B08D57;
+  --gold-soft: #D9C4A0;
+  --deep: #14110F;
+  --paper: #F6F1E8;
+  --arch: 999px 999px 0 0;
+}
+
+/* ---------- Limpieza: fuera marcas de agua antiguas y selector de portadas ---------- */
+.tailor-wm, .basting-rule, .cover-switcher, .hero-cover-layer, .wm-gallery { display: none !important; }
+
+/* ---------- Base ---------- */
+body { background: var(--linen); }
+::selection { background: var(--gold); color: var(--deep); }
+.grain { opacity: .05; mix-blend-mode: multiply; }
+
+/* Ornamentos de línea (nuevas marcas de agua) */
+.orn {
+  position: absolute; z-index: 1; pointer-events: none; user-select: none;
+  width: clamp(220px, 28vw, 440px); aspect-ratio: 1; opacity: .07;
+  background: center / contain no-repeat;
+  will-change: transform;
+}
+.orn--needle  { background-image: url('assets/img/orn-needle.svg'); }
+.orn--shears  { background-image: url('assets/img/orn-shears.svg'); }
+.orn--tape    { background-image: url('assets/img/orn-tape.svg'); }
+.orn--pattern { background-image: url('assets/img/orn-pattern.svg'); }
+.orn--button  { background-image: url('assets/img/orn-button.svg'); }
+.orn--thimble { background-image: url('assets/img/orn-thimble.svg'); }
+.orn.tl { top: 3rem; left: 2%; }
+.orn.tr { top: 3rem; right: 2%; }
+.orn.bl { bottom: 3rem; left: 2%; }
+.orn.br { bottom: 3rem; right: 2%; }
+.section--ink .orn, .footer .orn, .page-hero--dark .orn { filter: invert(1); opacity: .09; }
+.section > .orn + .container, .page-hero > .orn + .container { position: relative; z-index: 2; }
+@media (max-width: 760px) { .orn { width: 170px; opacity: .05; } }
+
+/* ---------- Tipografía más dramática ---------- */
+.display { letter-spacing: -.03em; line-height: .98; }
+.h2 { letter-spacing: -.025em; line-height: 1; font-size: clamp(2.3rem, 5vw, 4.4rem); }
+.eyebrow { color: var(--gold); letter-spacing: .26em; }
+.section--ink .eyebrow, .page-hero--dark .eyebrow { color: var(--gold-soft); }
+.display em, .h2 em, .h3 em { color: inherit; background: linear-gradient(transparent 82%, rgba(176,141,87,.28) 82% 92%, transparent 92%); }
+.section--ink .h2 em, .page-hero--dark .display em, .hero .display em { background: none; }
+.section { padding: clamp(5.5rem, 11vw, 10.5rem) 0; }
+.section-num { color: var(--gold); border-bottom-color: var(--gold-soft); font-size: 1.35rem; }
+
+/* ---------- Botones ---------- */
+.btn { border-radius: 999px; padding: 1.05rem 2.1rem; }
+.btn--sm { padding: .72rem 1.35rem; }
+.btn--gold { background: var(--gold); color: var(--deep); border-color: var(--gold); }
+.btn--gold::before { background: var(--linen); }
+.btn--gold:hover { color: var(--deep); }
+
+/* ---------- Header ---------- */
+.site-header { border-bottom-color: transparent; }
+.site-header.is-solid { background: rgba(250,248,245,.88); }
+.nav { flex-wrap: nowrap; }
+.nav a { letter-spacing: .14em; white-space: nowrap; }
+.site-header--subpage.is-solid { background: rgba(250,248,245,.96); }
+.nav a::after { height: 1px; background: var(--gold); }
+.site-header .btn--header { border-radius: 999px; }
+
+/* ==========================================================================
+   HERO (una sola portada, cinematográfica)
+   ========================================================================== */
+.hero { background: var(--deep); }
+.hero-media { grid-template-columns: 1fr minmax(0, 1.05fr) 1fr; }
+.hero-col--center { border-radius: var(--arch); margin: 5.5rem 0 0; overflow: hidden; }
+.hero-col + .hero-col { border-left: 0; }
+.hero-col--side { margin: 0; }
+.hero-col--side::after { content: ''; position: absolute; inset: 0; background: rgba(20,17,15,.38); z-index: 2; }
+.hero-shade {
+  background:
+    radial-gradient(120% 70% at 50% 100%, rgba(20,17,15,.88) 0%, rgba(20,17,15,0) 62%),
+    linear-gradient(180deg, rgba(20,17,15,.55) 0%, rgba(20,17,15,0) 30%);
+}
+.hero-content { padding-bottom: clamp(7.5rem, 15vh, 10rem); }
+.hero-content .container { grid-template-columns: 1.5fr .5fr; }
+.hero-title { font-size: clamp(3rem, 7.4vw, 7.4rem); max-width: 14ch; line-height: .94; }
+.hero-title em { font-style: italic; color: var(--gold-soft); }
+.hero-side p { font-size: 1rem; }
+.hero-vertical { letter-spacing: .3em; }
+.hero-controls { border-top-color: rgba(250,248,245,.18); backdrop-filter: blur(8px); background: rgba(20,17,15,.28); }
+.hero-badge {
+  position: absolute; z-index: 4; right: var(--gutter); top: calc(var(--header-h) + 1.6rem);
+  width: 118px; height: 118px; color: var(--linen); animation: spin 28s linear infinite;
+}
+.hero-badge text { font-family: var(--sans); font-size: 8.6px; letter-spacing: .26em; text-transform: uppercase; fill: currentColor; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 900px) {
+  .hero-badge { display: none; }
+  .hero-media { grid-template-columns: 1fr; }
+  .hero-col--side { display: none; }
+  .hero-col--center { margin: 0; border-radius: 0; }
+  .hero-content .container { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-title { font-size: clamp(2.7rem, 12vw, 4.2rem); }
+}
+
+/* hilo animado en portada */
+.hero-thread { position: absolute; z-index: 3; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .55; }
+.hero-thread path { fill: none; stroke: var(--gold-soft); stroke-width: 1.2; stroke-dasharray: 2600; stroke-dashoffset: 2600; transition: stroke-dashoffset 4.5s var(--silk-in-out) .4s; }
+.is-loaded .hero-thread path { stroke-dashoffset: 0; }
+
+/* Cinta */
+.marquee--ink { background: var(--deep); }
+.marquee--small .marquee-item span { color: var(--gold); }
+
+/* ==========================================================================
+   BLOQUE "PARA QUÉ OCASIÓN" · tarjetas en arco
+   ========================================================================== */
+.occ { background: var(--paper); }
+.occ-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.9rem, 2vw, 1.6rem); }
+.occ-card {
+  position: relative; display: block; aspect-ratio: 3/4.6; overflow: hidden; border-radius: var(--arch);
+  background: var(--deep); color: var(--linen); isolation: isolate;
+  transition: transform .8s var(--silk), box-shadow .8s var(--silk);
+}
+.occ-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.6s var(--silk), filter .8s; filter: saturate(.92); z-index: -2; }
+.occ-card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(20,17,15,.88) 0%, rgba(20,17,15,.05) 55%); }
+.occ-card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px -28px rgba(20,17,15,.6); }
+.occ-card:hover img { transform: scale(1.08); filter: saturate(1.05); }
+.occ-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem 1.5rem 1.8rem; text-align: center; }
+.occ-body small { display: block; font-size: .62rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: .55rem; }
+.occ-body h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.5rem, 2.1vw, 2rem); line-height: 1.05; }
+.occ-body p { font-size: .82rem; opacity: 0; max-height: 0; transition: all .6s var(--silk); color: #E8E2D6; }
+.occ-card:hover .occ-body p { opacity: 1; max-height: 6rem; margin-top: .7rem; }
+.occ-go { display: inline-flex; margin-top: .9rem; width: 38px; height: 38px; border: 1px solid rgba(250,248,245,.5); border-radius: 50%; align-items: center; justify-content: center; transition: background .4s, color .4s; }
+.occ-card:hover .occ-go { background: var(--linen); color: var(--deep); }
+@media (max-width: 1000px) { .occ-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .occ-grid { grid-template-columns: 1fr; } .occ-card { aspect-ratio: 3/4; } .occ-body p { opacity: 1; max-height: 6rem; margin-top: .6rem; } }
+
+/* ==========================================================================
+   SERVICIOS · franjas editoriales
+   ========================================================================== */
+.svc-list { border-top: 1px solid var(--hair); }
+.svc-row {
+  display: grid; grid-template-columns: 5rem 1.1fr 1fr auto; align-items: center; gap: clamp(1rem, 3vw, 3rem);
+  padding: clamp(1.6rem, 3vw, 2.6rem) 0; border-bottom: 1px solid var(--hair); position: relative;
+  transition: padding .6s var(--silk);
+}
+.svc-row:hover { padding-left: 1.2rem; padding-right: 1.2rem; }
+.svc-row::before { content: ''; position: absolute; inset: 0; background: var(--cotton); transform: scaleY(0); transform-origin: bottom; transition: transform .6s var(--silk); z-index: -1; }
+.svc-row:hover::before { transform: scaleY(1); }
+.svc-n { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--gold); }
+.svc-t { font-family: var(--serif); font-size: clamp(2rem, 4.4vw, 3.9rem); line-height: 1; letter-spacing: -.02em; }
+.svc-t em { font-style: italic; font-weight: 300; }
+.svc-d { color: var(--taupe); font-size: .96rem; max-width: 44ch; }
+.svc-tag { display: inline-block; font-size: .6rem; letter-spacing: .2em; text-transform: uppercase; background: var(--deep); color: var(--gold-soft); padding: .3rem .7rem; border-radius: 99px; margin-bottom: .6rem; }
+.svc-thumb { position: absolute; right: 8rem; top: 50%; width: 170px; aspect-ratio: 3/4; border-radius: var(--arch); overflow: hidden; opacity: 0; transform: translateY(-46%) rotate(4deg) scale(.9); transition: all .7s var(--silk); pointer-events: none; z-index: 3; }
+.svc-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.svc-row:hover .svc-thumb { opacity: 1; transform: translateY(-50%) rotate(-3deg) scale(1); }
+.svc-arrow { width: 54px; height: 54px; border: 1px solid var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all .5s var(--silk); }
+.svc-row:hover .svc-arrow { background: var(--deep); color: var(--linen); transform: rotate(-45deg); }
+@media (max-width: 900px) {
+  .svc-row { grid-template-columns: 2.4rem 1fr auto; }
+  .svc-d { grid-column: 2 / 3; grid-row: 2; }
+  .svc-thumb { display: none; }
+  .svc-arrow { width: 44px; height: 44px; }
+}
+
+/* Banda de números */
+.stats { border-top-color: var(--gold-soft); }
+.stat-num { color: var(--deep); }
+.stat + .stat { border-left-color: var(--gold-soft); }
+
+/* ==========================================================================
+   Imagen en arco (motivo de marca)
+   ========================================================================== */
+.arch { border-radius: var(--arch) !important; overflow: hidden; }
+.founder-collage .fc-a { border-radius: var(--arch); overflow: hidden; }
+.page-hero-frame { border-radius: var(--arch); overflow: hidden; }
+.page-hero-frame figcaption { background: linear-gradient(0deg, rgba(20,17,15,.7), transparent); color: var(--linen); padding-top: 3rem; }
+.origin-media { border-radius: 0 var(--arch-r, 0) 0 0; }
+.process-frame { border-radius: var(--arch); overflow: hidden; }
+.anatomy-stage { border-radius: 28px; overflow: hidden; }
+.reel { border-radius: 22px; }
+.look figure { border-radius: 4px; }
+.materials-hero { border-radius: 28px; overflow: hidden; }
+.visit-map { border-radius: 24px 24px 0 0; overflow: hidden; }
+
+/* Cabeceras de subpágina más ricas */
+.page-hero { position: relative; overflow: hidden; background: var(--paper); }
+.page-hero--cotton { background: var(--cotton); }
+.page-hero--dark { background: var(--deep); color: var(--linen); }
+.page-hero--dark .lead { color: #C9C2B6; }
+.page-hero--dark .breadcrumb, .page-hero--dark .breadcrumb a { color: #B9B3A8; }
+.page-hero .display { font-size: clamp(2.8rem, 6.4vw, 6rem); max-width: 14ch; }
+.page-hero-grid { position: relative; z-index: 2; }
+
+/* ==========================================================================
+   Citas · barra flotante en móvil
+   ========================================================================== */
+.cta-bar { display: none; }
+@media (max-width: 760px) {
+  .cta-bar {
+    display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; position: fixed; z-index: 180;
+    left: .7rem; right: .7rem; bottom: calc(.7rem + env(safe-area-inset-bottom));
+    transform: translateY(160%); transition: transform .6s var(--silk);
+  }
+  .cta-bar.is-visible { transform: none; }
+  .cta-bar a {
+    text-align: center; padding: .95rem .5rem; border-radius: 999px; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500;
+    background: rgba(20,17,15,.94); color: var(--linen); backdrop-filter: blur(10px); box-shadow: 0 10px 30px -10px rgba(0,0,0,.5);
+  }
+  .cta-bar a.wa { background: #25d366; color: #0b2e18; }
+  .fab-wa { display: none; }
+  body { padding-bottom: 0; }
+}
+
+/* ==========================================================================
+   Pie de página rico
+   ========================================================================== */
+.footer { background: var(--deep); position: relative; }
+.footer .orn { position: absolute; right: 2%; top: 5rem; width: 320px; }
+.footer-cta .h2 { font-size: clamp(2.6rem, 6vw, 5.4rem); max-width: 14ch; }
+.footer-big {
+  font-family: var(--serif); font-style: italic; font-weight: 300; text-align: center; line-height: .8;
+  font-size: clamp(4rem, 17vw, 17rem); letter-spacing: -.04em; color: transparent;
+  -webkit-text-stroke: 1px rgba(250,248,245,.22); margin: clamp(2rem, 5vw, 4rem) 0 1rem; white-space: nowrap;
+  user-select: none;
+}
+.footer-logo { display: none; }
+
+/* Pasillo horizontal (lookbook destacado) */
+.hscroll { display: flex; gap: clamp(.9rem, 2vw, 1.6rem); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--gutter) 1.5rem; scrollbar-width: none; cursor: grab; scroll-padding-left: var(--gutter); }
+.hscroll::-webkit-scrollbar { display: none; }
+.hscroll > * { flex: 0 0 min(78vw, 360px); scroll-snap-align: start; }
+.hscroll.is-dragging { cursor: grabbing; scroll-snap-type: none; }
+.hscroll .look { margin: 0; break-inside: auto; }
+.hscroll .look img { aspect-ratio: 4/5; object-fit: cover; }
+.hscroll .look:nth-child(even) { margin-top: 3rem; }
+.hscroll .look figure { border-radius: var(--arch); }
+
+/* Pulido de enfoque y movimiento */
+@media (prefers-reduced-motion: reduce) { .hero-badge { animation: none; } .hero-thread path { transition: none; stroke-dashoffset: 0; } }
